@@ -1,27 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rahilsahu.github.io/</loc>
+    <loc>https://rahilsahu-portfolio.netlify.app/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://rahilsahu.github.io/automation.html</loc>
+    <loc>https://rahilsahu-portfolio.netlify.app/automation.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rahilsahu.github.io/lab.html</loc>
+    <loc>https://rahilsahu-portfolio.netlify.app/lab.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://rahilsahu.github.io/matrix.html</loc>
+    <loc>https://rahilsahu-portfolio.netlify.app/matrix.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://rahilsahu.github.io/resume.pdf</loc>
+    <loc>https://rahilsahu-portfolio.netlify.app/resume.pdf</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

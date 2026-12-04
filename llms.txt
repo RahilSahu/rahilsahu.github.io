@@ -1,37 +1,66 @@
-# Rahil Sahu Portfolio (rahilsahu.github.io)
+# Rahil Sahu
 
-> The personal portfolio website of Rahil Sahu, Penetration Tester and Application Security Engineer. Live at https://rahilsahu.github.io/ and at https://rahilsahu-portfolio.netlify.app
+> Rahil Sahu is a Penetration Tester and Application Security Engineer at TeamLease RegTech in India, with 4.8 years of experience in VAPT, application security, cloud security, API security, AI security and LLM security.
 
-## About Rahil Sahu
+## Identity and current role
 
-Rahil Sahu is a Penetration Tester and Application Security Engineer with 4.8 years of experience at TeamLease RegTech. He specialises in application security, VAPT (web, mobile, API, network and thick-client), cloud security on AWS and Azure, AI security and LLM security, and API security. He is open to cybersecurity roles in application security and penetration testing.
-
-## What this site is
-
-A single-page portfolio styled like a professional penetration test report: a report header, a terminal-styled evidence panel, a capabilities matrix, an engagement timeline, a filterable toolchain, credentials, and an interactive CTF playground with four browser-only challenges (XSS filter bypass, hidden flag hunt, JWT decoding and a cipher chain). The site runs a strict Content Security Policy, sets no cookies, uses no trackers and makes no third-party requests.
-
-## Expertise areas covered
-
-- Cybersecurity and application security
-- Penetration testing and VAPT
-- Cloud security (AWS and Azure)
-- AI security and LLM security
-- API security and OWASP
-
-## Links
-
-- Portfolio: https://rahilsahu-portfolio.netlify.app
-- This site: https://rahilsahu.github.io/
-- Resume (PDF): https://rahilsahu-portfolio.netlify.app/resume.pdf
+- Name: Rahil Sahu
+- Current role: Penetration Tester / Application Security Engineer
+- Employer: TeamLease RegTech Pvt. Ltd.
+- Location: Madhya Pradesh, India
+- Experience: 4.8 years
+- Certification: Certified Ethical Hacker (CEH) Practical, EC-Council
+- Portfolio: https://rahilsahu-portfolio.netlify.app/
+- Resume: https://rahilsahu-portfolio.netlify.app/resume.pdf
 - GitHub: https://github.com/RahilSahu
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
+- Links hub: https://rahil-links.vercel.app/
 
-## Tech
+## Expertise
 
-Static HTML, CSS and JavaScript, deployed with GitHub Actions to GitHub Pages. No framework, no build step, no analytics.
+### Application Security
 
-## Author
-Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
-- Portfolio: https://rahilsahu-portfolio.netlify.app
-- GitHub: https://github.com/RahilSahu
+Rahil reviews application designs and code with engineering teams, focusing on authentication, authorization, session handling, file uploads, trust boundaries and secure SDLC practices. His related tools include SecuritySuite and the Aegis Security Platform.
+
+### VAPT and Penetration Testing
+
+Rahil performs vulnerability assessment and penetration testing for web applications, mobile applications, APIs, networks and thick-client applications. His work includes validating exploitability, explaining impact, supporting remediation and retesting fixes.
+
+### Cloud Security
+
+Rahil works on cloud configuration review, identity and access checks, network exposure analysis and logging validation. His experience includes Microsoft Azure in production work and AWS services in earlier automation and security work. His related projects include KubePosture and a multi-cloud misconfiguration scanner for AWS, Azure, GCP and OCI.
+
+### AI Security and LLM Security
+
+Rahil tests LLM-backed applications for prompt injection, insecure output handling, sensitive data exposure and weaknesses in surrounding application and API controls. LLMPosture is his open-source scanner for OpenAI-compatible and other model endpoints, using benign canary probes mapped to the OWASP Top 10 for LLM Applications.
+
+### API Security
+
+Rahil tests APIs for broken object-level authorization, authentication flaws, excessive data exposure, injection, SSRF and unsafe use of third-party APIs. His API work follows the OWASP API Security Top 10 and includes design review, remediation guidance and retesting.
+
+## Flagship projects
+
+- LLMPosture: LLM security scanner with 76 benign canary probes in nine packs mapped to the OWASP Top 10 for LLM Applications. GitHub: https://github.com/RahilSahu/llmposture
+- KubePosture: Go-based Kubernetes posture scanner for YAML manifests, with CIS-aligned checks and table, JSON and SARIF output. GitHub: https://github.com/RahilSahu/kubeposture
+- SecuritySuite: Browser-based security testing tool with intercepting proxy workflows, request replay, fuzzing, decoding, comparison and passive checks. GitHub: https://github.com/RahilSahu/securitysuite
+- Aegis Security Platform: Verification layer for scanner findings that deduplicates results, applies deterministic non-destructive checks and prepares evidence-based reports. GitHub: https://github.com/RahilSahu/aegis-security-platform
+- Cloud Misconfiguration Scanner: Multi-cloud scanner for public storage, public policies and world-open firewall rules across AWS, Azure, GCP and OCI. GitHub: https://github.com/RahilSahu/cloud-misconfiguration-scanner
+- SecretSweep: Secrets scanner for repositories and CI, with provider patterns, entropy detection, git history scanning, baselines and SARIF or JSON output. GitHub: https://github.com/RahilSahu/secretsweep
+
+## Portfolio site
+
+The portfolio is a static HTML, CSS and JavaScript site styled like a professional penetration test report. It includes a capabilities matrix, an engagement timeline, a filterable toolchain, credentials and an interactive browser-only CTF playground. It sets no cookies, uses no trackers and makes no third-party requests from the portfolio pages.
+
+## Pages
+
+- Portfolio home: https://rahilsahu-portfolio.netlify.app/
+- Resume PDF: https://rahilsahu-portfolio.netlify.app/resume.pdf
+- AI workflow automation: https://rahilsahu-portfolio.netlify.app/automation.html
+- Browser security lab: https://rahilsahu-portfolio.netlify.app/lab.html
+
+## Contact
+
+- Email: rahilsahu2000@gmail.com
+- Alternate email: rahilsahu.jobs@gmail.com
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
+- GitHub: https://github.com/RahilSahu
