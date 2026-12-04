@@ -1,0 +1,37 @@
+# Rahil Sahu Portfolio (rahilsahu.github.io)
+
+> The personal portfolio website of Rahil Sahu, Penetration Tester and Application Security Engineer. Live at https://rahilsahu.github.io/ and at https://rahilsahu-portfolio.netlify.app
+
+## About Rahil Sahu
+
+Rahil Sahu is a Penetration Tester and Application Security Engineer with 4.8 years of experience at TeamLease RegTech. He specialises in application security, VAPT (web, mobile, API, network and thick-client), cloud security on AWS and Azure, AI security and LLM security, and API security. He is open to cybersecurity roles in application security and penetration testing.
+
+## What this site is
+
+A single-page portfolio styled like a professional penetration test report: a report header, a terminal-styled evidence panel, a capabilities matrix, an engagement timeline, a filterable toolchain, credentials, and an interactive CTF playground with four browser-only challenges (XSS filter bypass, hidden flag hunt, JWT decoding and a cipher chain). The site runs a strict Content Security Policy, sets no cookies, uses no trackers and makes no third-party requests.
+
+## Expertise areas covered
+
+- Cybersecurity and application security
+- Penetration testing and VAPT
+- Cloud security (AWS and Azure)
+- AI security and LLM security
+- API security and OWASP
+
+## Links
+
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- This site: https://rahilsahu.github.io/
+- Resume (PDF): https://rahilsahu-portfolio.netlify.app/resume.pdf
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
+
+## Tech
+
+Static HTML, CSS and JavaScript, deployed with GitHub Actions to GitHub Pages. No framework, no build step, no analytics.
+
+## Author
+Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
