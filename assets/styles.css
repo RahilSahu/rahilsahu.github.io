@@ -1103,11 +1103,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
    17 · SCROLL REVEAL ANIMATION
    ============================================================ */
 .will-reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+  /* Reveal animation removed 2026-12-06: content is visible immediately.
+     On phones the fade/translate made text render late and ghost while scrolling. */
+  opacity: 1;
+  transform: none;
+  transition: none;
 }
 .will-reveal.is-revealed {
   opacity: 1;
@@ -1127,7 +1127,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Hero title glitch on load */
 .hero-title {
   position: relative;
-  animation: heroFadeIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: none;
 }
 @keyframes heroFadeIn {
   from { opacity: 0; transform: translateY(6px); letter-spacing: 0.02em; }
@@ -2487,7 +2487,7 @@ body.is-loaded #veil { opacity: 0; pointer-events: none; }
 #toTop.is-visible { opacity: 1; transform: none; pointer-events: auto; }
 #toTop:hover { border-color: var(--accent); color: var(--accent); }
 
-.will-reveal { transition-delay: var(--reveal-delay, 0ms); }
+.will-reveal { transition-delay: 0ms; }
 
 .hero-title { font-size: clamp(2.3rem, 1.6rem + 4.5vw, 3.75rem); }
 .section-title { font-size: clamp(1.55rem, 1.2rem + 2.6vw, 2.4rem); }
@@ -2788,7 +2788,7 @@ body.is-loaded #veil { opacity: 0; pointer-events: none; }
 #toTop.is-visible { opacity: 1; transform: none; pointer-events: auto; }
 #toTop:hover { border-color: var(--accent); color: var(--accent); }
 
-.will-reveal { transition-delay: var(--reveal-delay, 0ms); }
+.will-reveal { transition-delay: 0ms; }
 
 .hero-title { font-size: clamp(2.3rem, 1.6rem + 4.5vw, 3.75rem); }
 .section-title { font-size: clamp(1.55rem, 1.2rem + 2.6vw, 2.4rem); }
