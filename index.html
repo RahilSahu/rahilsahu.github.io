@@ -42,13 +42,6 @@
   <link rel="stylesheet" href="assets/styles.css?v=20261108a">
   <link rel="stylesheet" href="assets/palette.css?v=20261108a">
 
-  <!-- Additive enhancement layer: book cover page-turn, liquid glass, ambient graphics.
-       enhance.js is intentionally NOT deferred — it sets the boot class before first
-       paint so the page never flashes ahead of the cover. Both files are same-origin,
-       so the existing CSP ('self') already covers them. -->
-  <link rel="stylesheet" href="assets/enhance.css?v=20261108a">
-  <script src="assets/enhance.js?v=20261108a"></script>
-
   <!-- JSON-LD: Person and WebSite -->
   <script type="application/ld+json">
   {
@@ -146,7 +139,7 @@
         <a href="#expertise">Expertise</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="resume.pdf">Resume (PDF)</a>
+        <a href="resume.pdf">Resume</a>
         <a href="#resume">Career profile</a>
         <a href="#toolchain">Toolchain</a>
         <a href="#credentials">Credentials</a>
@@ -160,7 +153,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-ghost btn-small" href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume (PDF)</a>
+        <a class="btn btn-ghost btn-small" href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume</a>
         <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
           <span aria-hidden="true"></span>
         </button>
@@ -226,7 +219,7 @@
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="#engagement">Request an engagement</a>
-            <a class="btn btn-ghost" href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume (PDF)</a>
+            <a class="btn btn-ghost" href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume</a>
           </div>
         </div>
 
@@ -686,6 +679,68 @@
             </ul>
             <p class="proj-links"><a class="proj-repo" href="https://github.com/RahilSahu/aegis-security-platform" target="_blank" rel="noopener">GitHub repo</a></p>
           </article>
+          <article class="proj-card">
+            <div class="proj-head">
+              <span class="proj-kind">security testing tool</span>
+              <span class="proj-badge is-flagship">flagship</span>
+            </div>
+            <h3 class="proj-title">SecuritySuite</h3>
+            <p class="proj-desc">
+              A Burp-style security testing toolkit that runs in the browser: intercepting proxy workflows through a
+              server relay, repeater, intruder fuzzing, passive checks and collections, with an SSRF-guarded relay so
+              private and metadata addresses stay blocked. Also ships as an Android app with an inbuilt Chromium
+              browser and traffic interceptor.
+            </p>
+            <ul class="proj-stack" aria-label="Capabilities">
+              <li>proxy &amp; intercept</li>
+              <li>fuzzing</li>
+              <li>passive scanning</li>
+              <li>Android app</li>
+            </ul>
+            <p class="proj-links"><a class="proj-repo" href="https://github.com/RahilSahu/securitysuite" target="_blank" rel="noopener">GitHub repo</a> <a class="proj-repo" href="https://securitysuite-woad.vercel.app" target="_blank" rel="noopener">Live demo</a></p>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-head">
+              <span class="proj-kind">ai security scanner</span>
+              <span class="proj-badge">live demo</span>
+            </div>
+            <h3 class="proj-title">LLMPosture</h3>
+            <p class="proj-desc">
+              Security scanner for LLM applications: 76 benign canary probes in nine packs mapped to the OWASP LLM
+              Top 10 2026, covering prompt injection, hidden context exposure, jailbreak resistance, encoding bypasses
+              and excessive agency. Scores any OpenAI-compatible endpoint and produces a graded report; run the CLI
+              or the hosted web scanner.
+            </p>
+            <ul class="proj-stack" aria-label="Capabilities">
+              <li>prompt injection</li>
+              <li>OWASP LLM Top 10</li>
+              <li>canary probes</li>
+              <li>scoring &amp; reports</li>
+            </ul>
+            <p class="proj-links"><a class="proj-repo" href="https://github.com/RahilSahu/llmposture" target="_blank" rel="noopener">GitHub repo</a> <a class="proj-repo" href="https://llmposture.vercel.app" target="_blank" rel="noopener">Live demo</a></p>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-head">
+              <span class="proj-kind">project management</span>
+              <span class="proj-badge">open source</span>
+            </div>
+            <h3 class="proj-title">CollabFlow</h3>
+            <p class="proj-desc">
+              Open-source, self-hosted project and task management: shared projects, teams with admin, manager and
+              user roles, and TOTP two-factor login, all in a single Docker container (React, Node.js, SQLite).
+              Co-developed with Tanish Sahu.
+            </p>
+            <ul class="proj-stack" aria-label="Capabilities">
+              <li>React + Node.js</li>
+              <li>SQLite</li>
+              <li>Docker</li>
+              <li>TOTP 2FA</li>
+            </ul>
+            <p class="proj-links"><a class="proj-repo" href="https://github.com/Tanishsahu13/collabflow" target="_blank" rel="noopener">GitHub repo</a></p>
+          </article>
+
 
           <article class="proj-card">
             <div class="proj-head">
@@ -1216,7 +1271,7 @@
         <p class="section-lead">Rahil Sahu is a Penetration Tester and Application Security Engineer at TeamLease RegTech with 4.8 years of experience. His work covers VAPT for web, mobile, API and network surfaces, security architecture review, cloud security on AWS and Azure, API security, AI security and LLM security.</p>
         <p class="section-lead">The resume includes his experience at TeamLease RegTech and Softude, his CEH Practical certification, and the open-source security projects described on this page, including LLMPosture, KubePosture, SecuritySuite, Aegis and his cloud misconfiguration scanner.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume (PDF)</a>
+          <a class="btn btn-primary" href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume</a>
           <a class="btn btn-ghost" href="https://github.com/RahilSahu" target="_blank" rel="noopener">GitHub profile</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/rahilsahu" target="_blank" rel="noopener">LinkedIn profile</a>
         </div>
@@ -1263,7 +1318,7 @@
             </li>
             <li>
               <span class="contact-label">Resume</span>
-              <a href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume (PDF)</a>
+              <a href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume</a>
             </li>
           </ul>
         </div>
@@ -1330,7 +1385,8 @@
       <div class="footer-col">
         <p class="footer-title">Links</p>
         <ul class="footer-links">
-          <li><a href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume (PDF)</a></li>
+          <li><a href="resume.pdf" download="Rahil_Sahu_Resume.pdf">Resume</a></li>
+          <li><a href="https://rahil-links.vercel.app" rel="noopener noreferrer" target="_blank">Links Hub</a></li>
           <li><a href="https://www.linkedin.com/in/rahilsahu" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
           <li><a href="https://github.com/RahilSahu" rel="noopener noreferrer" target="_blank">GitHub</a></li>
           <li><a href="mailto:rahilsahu2000@gmail.com">Email</a></li>

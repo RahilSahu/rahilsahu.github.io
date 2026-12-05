@@ -43,6 +43,8 @@ Rahil tests APIs for broken object-level authorization, authentication flaws, ex
 - LLMPosture: LLM security scanner with 76 benign canary probes in nine packs mapped to the OWASP Top 10 for LLM Applications. GitHub: https://github.com/RahilSahu/llmposture
 - KubePosture: Go-based Kubernetes posture scanner for YAML manifests, with CIS-aligned checks and table, JSON and SARIF output. GitHub: https://github.com/RahilSahu/kubeposture
 - SecuritySuite: Browser-based security testing tool with intercepting proxy workflows, request replay, fuzzing, decoding, comparison and passive checks. GitHub: https://github.com/RahilSahu/securitysuite
+- CollabFlow: Open-source, self-hosted project management application (React, Node.js, SQLite, Docker) with team roles and TOTP two-factor login, co-developed with Tanish Sahu. GitHub: https://github.com/Tanishsahu13/collabflow
+- WebCraft: Web services studio offering websites, catalogues, inventory, invitation cards, AI chatbots, VAPT, cloud security, project management and AI background verification. Site: https://webcraft-services.vercel.app
 - Aegis Security Platform: Verification layer for scanner findings that deduplicates results, applies deterministic non-destructive checks and prepares evidence-based reports. GitHub: https://github.com/RahilSahu/aegis-security-platform
 - Cloud Misconfiguration Scanner: Multi-cloud scanner for public storage, public policies and world-open firewall rules across AWS, Azure, GCP and OCI. GitHub: https://github.com/RahilSahu/cloud-misconfiguration-scanner
 - SecretSweep: Secrets scanner for repositories and CI, with provider patterns, entropy detection, git history scanning, baselines and SARIF or JSON output. GitHub: https://github.com/RahilSahu/secretsweep
