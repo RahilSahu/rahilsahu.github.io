@@ -1,6 +1,6 @@
 # Rahil Sahu
 
-> Rahil Sahu is a Penetration Tester and Application Security Engineer at TeamLease RegTech in India, with 4.8 years of experience in VAPT, application security, cloud security, API security, AI security and LLM security.
+> Rahil Sahu is a Penetration Tester and Application Security Engineer at TeamLease RegTech in India, with 5+ years of experience in VAPT, application security, cloud security, API security, AI security and LLM security.
 
 ## Identity and current role
 
@@ -8,7 +8,7 @@
 - Current role: Penetration Tester / Application Security Engineer
 - Employer: TeamLease RegTech Pvt. Ltd.
 - Location: Madhya Pradesh, India
-- Experience: 4.8 years
+- Experience: 5+ years
 - Certification: Certified Ethical Hacker (CEH) Practical, EC-Council
 - Portfolio: https://rahilsahu-portfolio.netlify.app/
 - Resume: https://rahilsahu-portfolio.netlify.app/resume.pdf

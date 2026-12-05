@@ -1655,8 +1655,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ============================================================
    28 · BOOSTED MATRIX RAIN VISIBILITY
    ============================================================ */
-.matrix-canvas { opacity: 0.14 !important; }
-[data-theme="dark"] .matrix-canvas { opacity: 0.20 !important; }
+.matrix-canvas { opacity: 0.22 !important; }
+[data-theme="dark"] .matrix-canvas { opacity: 0.32 !important; }
 
 /* ============================================================
    29 · SECTION TITLES — heavier presence
@@ -2854,9 +2854,9 @@ body.is-loaded #veil { opacity: 0; pointer-events: none; }
 .sevdist-fill.sev-high { background: var(--sev-high); }
 .sevdist-fill.sev-medlow { background: var(--sev-med); }
 /* Widths live in CSS (not inline styles) to respect the strict CSP. */
-.sevdist-fill.sev-w-crit { width: 12.3%; }
-.sevdist-fill.sev-w-high { width: 27.7%; }
-.sevdist-fill.sev-w-medlow { width: 60%; }
+.sevdist-fill.sev-w-crit { width: 12%; }
+.sevdist-fill.sev-w-high { width: 24%; }
+.sevdist-fill.sev-w-medlow { width: 64%; }
 .sevdist-num { font-family: var(--font-mono); font-size: var(--step--1); text-align: right; }
 
 /* Copy-email buttons (engagement section) */
