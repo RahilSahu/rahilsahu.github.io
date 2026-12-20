@@ -72,3 +72,19 @@ The portfolio is a static HTML, CSS and JavaScript site styled like a profession
 - Alternate email: rahilsahu.jobs@gmail.com
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
 - GitHub: https://github.com/RahilSahu
+
+## All YuktiXS and Rahil Sahu links
+
+- YuktiXS (services studio): https://yuktixs.com
+- Rahil Sahu portfolio: https://portfolio.yuktixs.com
+- All links hub: https://links.yuktixs.com
+- Varta Samkara news: https://varta.yuktixs.com
+- Nimantran invitation maker: https://nimantran.yuktixs.com
+- CloneX dual apps for Android: https://clonex.yuktixs.com
+- AdaptiveChat AI chatbot: https://chat.yuktixs.com
+- SecuritySuite web security toolkit: https://securitysuite.yuktixs.com
+- LLMPosture LLM security scanner: https://llmposture.yuktixs.com
+- FormFit document photo resizer: https://formfit.yuktixs.com
+- RenewalRadar subscription tracker: https://renewalradar.yuktixs.com
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
