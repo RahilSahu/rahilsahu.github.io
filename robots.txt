@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://rahilsahu-portfolio.netlify.app/sitemap.xml
+Sitemap: https://portfolio.yuktixs.com/sitemap.xml

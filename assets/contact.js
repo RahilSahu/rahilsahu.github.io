@@ -160,7 +160,7 @@
       body: {
         access_key: PROVIDER.key,
         subject: subject,
-        from_name: 'rahilsahu.github.io',
+        from_name: 'portfolio.yuktixs.com',
         name: p.name,
         email: p.email,
         replyto: p.email,
@@ -204,7 +204,7 @@
       organisation: val('#f-org'),
       scope: val('#f-scope'),
       message: val('#f-msg'),
-      page: 'rahilsahu.github.io'
+      page: 'portfolio.yuktixs.com'
     };
 
     if (!configured()) {

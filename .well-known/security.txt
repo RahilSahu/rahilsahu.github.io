@@ -8,5 +8,5 @@ Contact: mailto:rahilsahu.jobs@gmail.com
 Contact: https://www.linkedin.com/in/rahilsahu
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en
-Canonical: https://rahilsahu.github.io/.well-known/security.txt
-Policy: https://rahilsahu.github.io/#engagement
+Canonical: https://portfolio.yuktixs.com/.well-known/security.txt
+Policy: https://portfolio.yuktixs.com/#engagement

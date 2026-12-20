@@ -1,10 +1,10 @@
-# rahilsahu.github.io
+# portfolio.yuktixs.com
 
 Personal portfolio for Rahil Sahu — Application Security Engineer, Indore, India.
 
 ## Live
 
-https://rahilsahu.github.io/
+https://portfolio.yuktixs.com/
 
 ## What it is
 
