@@ -14,6 +14,8 @@
 - Resume: https://portfolio.yuktixs.com/resume.pdf
 - GitHub: https://github.com/RahilSahu
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
+- Instagram: https://www.instagram.com/whateveritis_19/
+- YouTube: https://www.youtube.com/@WhateverItIsQuiz
 - Links hub: https://links.yuktixs.com/
 
 ## Expertise
@@ -45,6 +47,9 @@ Rahil tests APIs for broken object-level authorization, authentication flaws, ex
 - SecuritySuite: Browser-based security testing tool with intercepting proxy workflows, request replay, fuzzing, decoding, comparison and passive checks. GitHub: https://github.com/RahilSahu/securitysuite
 - CollabFlow: Open-source, self-hosted project management application (React, Node.js, SQLite, Docker) with team roles and TOTP two-factor login, co-developed with Tanish Sahu. GitHub: https://github.com/Tanishsahu13/collabflow
 - YuktiXS: Web services studio offering websites, catalogues, inventory, invitation cards, AI chatbots, VAPT, cloud security, project management and AI background verification. Site: https://yuktixs.com
+- CloneX: Android dual-apps cloner that runs a second copy of an app in a virtual space, built by Rahil for his own phone. Site: https://clonex.yuktixs.com/
+- Nimantran: Online invitation-card maker for Indian family events, built and run by Rahil. Site: https://nimantran.yuktixs.com/
+- Varta & Samkara: Static news and study website from India with daily verified news, the Unforgotten Heroes series and current-affairs study points. Site: https://varta.yuktixs.com/
 - Aegis Security Platform: Verification layer for scanner findings that deduplicates results, applies deterministic non-destructive checks and prepares evidence-based reports. GitHub: https://github.com/RahilSahu/aegis-security-platform
 - Cloud Misconfiguration Scanner: Multi-cloud scanner for public storage, public policies and world-open firewall rules across AWS, Azure, GCP and OCI. GitHub: https://github.com/RahilSahu/cloud-misconfiguration-scanner
 - SecretSweep: Secrets scanner for repositories and CI, with provider patterns, entropy detection, git history scanning, baselines and SARIF or JSON output. GitHub: https://github.com/RahilSahu/secretsweep
@@ -62,6 +67,7 @@ The portfolio is a static HTML, CSS and JavaScript site styled like a profession
 
 ## Contact
 
+- Business email: hello@yuktixs.com
 - Email: rahilsahu2000@gmail.com
 - Alternate email: rahilsahu.jobs@gmail.com
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
