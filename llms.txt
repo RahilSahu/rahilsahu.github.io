@@ -14,7 +14,7 @@
 - Resume: https://portfolio.yuktixs.com/resume.pdf
 - GitHub: https://github.com/RahilSahu
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
-- Links hub: https://rahil-links.vercel.app/
+- Links hub: https://links.yuktixs.com/
 
 ## Expertise
 
